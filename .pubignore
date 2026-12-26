@@ -1,0 +1,15 @@
+.DS_Store
+packages
+.project
+.settings
+/.idea
+/*.iml
+.packages
+.dart_tool/
+pubspec.lock
+/example/ogurets_run.dart
+
+/analysis_options.yaml
+/doc/
+/example/test/
+/test/
